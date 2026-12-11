@@ -1,3 +1,9 @@
 1. typescript install globally "npm install -g typescript" or single project "npm install typescript --save-dev"
+
 2. version checking typescript "tsc -v" or "tsc -version"
+
 3. file compiling system, single file "tsc fileName" or multiple file "tsc fileName fileName"
+
+4. error file compiling stop by tsConfigFile, first tsConfigFile initialize "tsc --init", then write in tsConfigFile ""noEmitOnError": true" 
+
+5. 
