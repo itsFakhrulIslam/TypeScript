@@ -1,3 +1,1 @@
-console.log('hello');
-const myName = 'fakhrul islam'
-console.log(myName);
+console.log('testing hello');
