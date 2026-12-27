@@ -18,3 +18,42 @@
     enum
     tuple
  */
+
+//! array
+
+let bazarList: string[] = ["eggs", "milk", "oil"]; //todo string array
+console.log(bazarList);
+// bazarList.push(12)
+// console.log(bazarList);
+
+let bazarList1: (string | boolean | number)[] = [
+  "eggs",
+  "milk",
+  "oil",
+  true,
+  12,
+]; //todo own explored mixed type aray
+console.log(bazarList1);
+bazarList1.push(false);
+console.log(bazarList1);
+bazarList1.push(424);
+console.log(bazarList1);
+// bazarList1.push(null);
+// console.log(bazarList1);
+
+let marksList: number[] = [12, 43, 64, 77, 65, 24, 90]; //todo number array
+console.log(marksList.length);
+console.log(marksList);
+marksList.push(99);
+console.log(marksList.length);
+console.log(marksList);
+
+//! tuple
+let person: [string, number] = ["miraj", 23];
+console.log(person);
+
+let person1: [string, number, boolean] = ["siraj", 34, false];
+console.log(person1);
+
+let couple: [string, string] = ["husband", "wife"];
+console.log(couple);
