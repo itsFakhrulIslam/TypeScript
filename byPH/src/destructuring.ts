@@ -74,3 +74,10 @@ const {
   delivery: { status: deliveryStatus }, //! name alias
 } = order;
 console.log(name, phone, status, deliveryStatus);
+
+//* array destructuring
+const mySoul = ["me", "mrs", "son"];
+console.log(mySoul);
+
+const [, myHeart] = mySoul;
+console.log(myHeart);
