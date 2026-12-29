@@ -33,7 +33,15 @@ const userAge = {
 };
 
 const userInfo = {
-    ...usersName,
-    ...userAge
-}
+  ...usersName,
+  ...userAge,
+};
 console.log(userInfo);
+
+// rest operator in object
+const sayEidSalam = (...input: string[]) => {
+  return input.forEach((item) =>
+    console.log(`Assalamu Alaikum ${item}, Eid Mubarak`),
+  );
+};
+sayEidSalam(...mirajFam);
