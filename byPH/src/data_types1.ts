@@ -57,3 +57,24 @@ console.log(person1);
 
 let couple: [string, string] = ["husband", "wife"];
 console.log(couple);
+
+//! refference type: object
+const userInfo: {
+  fathersName: "Abdul Kuddus Gazi"; //! value as a type. its called "litaral type" in ts
+  readonly mothersName: "Lutfa Begum"; //! access modifire
+  firstName: string;
+  middleName?: string;
+  lastName: string;
+  age: number;
+  isMan: boolean;
+  isMarried?: boolean; //! its called "optional type" in ts
+} = {
+  fathersName: "Abdul Kuddus Gazi",
+  mothersName: "Lutfa Begum",
+  firstName: "fakhrul",
+  lastName: "miraj",
+  age: 23,
+  isMan: true,
+  isMarried: true,
+};
+console.log(userInfo);
